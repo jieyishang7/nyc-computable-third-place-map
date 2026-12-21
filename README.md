@@ -1,4 +1,6 @@
-# NYC Third Places
+# Computable Third Place
+
+**Live map:** https://jieyishang7.github.io/nyc-computable-third-place-map/
 
 An interactive map of cafés, libraries, bookstores, parks and community centers in the five boroughs of New York City. Search by name, filter by borough and category, and click a place to see its name, category and address.
 
