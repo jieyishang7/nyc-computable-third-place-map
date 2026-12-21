@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Computable Third Place</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&display=swap">
+  <link rel="stylesheet" href="style.css?v=23">
+</head>
+<body>
+  <main id="map" aria-label="Map"></main>
+  <div id="style-switch" class="style-switch" role="group" aria-label="Map style"></div>
+
+  <aside id="panel">
+    <header class="hero">
+      <h1>Computable Third Place</h1>
+      <p class="lede">Cafés, libraries, bookstores, parks and community centers across the five boroughs, from OpenStreetMap and NYC Open Data.</p>
+    </header>
+
+    <label class="search">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5" fill="none" stroke="currentColor" stroke-width="2"/><path d="m15.5 15.5 4.5 4.5" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+      <span class="visually-hidden">Search places by name</span>
+      <input id="search" type="search" placeholder="Search places  ( / )" autocomplete="off">
+    </label>
+
+    <section>
+      <h2>Borough</h2>
+      <div id="boroughs" class="chips" role="group" aria-label="Borough"></div>
+    </section>
+
+    <section>
+      <h2>Category</h2>
+      <div id="categories" class="cats" role="group" aria-label="Category"></div>
+      <div class="cats chain-filter">
+        <button id="chains" type="button" aria-pressed="true" title="Starbucks, Dunkin', Pret, Barnes &amp; Noble and other big chains">
+          <span class="check"></span><span>Include chains</span><span class="hint">Starbucks, Dunkin'…</span><span class="n"></span>
+        </button>
+      </div>
+    </section>
+
+    <section class="results">
+      <h2><span><b id="count">0</b><span id="count-label"> places</span></span> <button id="reset" type="button">Reset</button></h2>
+      <div class="list-tools">
+        <div id="list-mode" class="seg" role="group" aria-label="Which places to list">
+          <button type="button" data-inview="true" title="List follows the map as you move it">In view</button>
+          <button type="button" data-inview="false">Whole city</button>
+        </div>
+        <button id="surprise" type="button" title="Jump to a random place">Surprise me</button>
+      </div>
+      <ol id="list"></ol>
+    </section>
+
+    <footer id="credits"></footer>
+  </aside>
+
+  <script src="config.js?v=23"></script>
+  <!-- Optional, git-ignored: your Mapbox token for this computer. Missing online on purpose. -->
+  <script src="config.local.js"></script>
+  <script src="icons.js?v=23"></script>
+  <script src="illustrated.js?v=23"></script>
+  <script src="basemap.js?v=23"></script>
+  <script src="app.js?v=23"></script>
+</body>
+</html>

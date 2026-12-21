@@ -1,0 +1,12 @@
+# Private: your Mapbox token for this computer
+web/config.local.js
+
+# Downloaded / generated files (recreate with: python3 scripts/build_places.py --refresh)
+data/sources/
+scripts/.cache/
+exports/
+
+# Local tooling
+.claude/
+.DS_Store
+__pycache__/
