@@ -31,7 +31,7 @@ The map uses Mapbox when `web/config.js` has a token, and falls back to the free
 3. Optional: set `mapboxStyle` to another Mapbox style, or to one you design in Mapbox Studio (`mapbox://styles/<user>/<style-id>`).
 4. Before publishing, restrict the token to your site's URL in the Mapbox dashboard, since anyone can read it from the page.
 
-The **Clean / Illustrated** switch at the top right changes the look. Clean uses Mapbox (or OpenFreeMap without a token). Illustrated always uses OpenFreeMap tiles with the app's own colors and textures, so its attribution is OpenFreeMap / OpenMapTiles / OpenStreetMap. The last choice is remembered in the browser.
+The **Clean / Illustrated** switch at the top right changes the look. Clean uses Mapbox (or OpenFreeMap without a token). Illustrated always uses OpenFreeMap tiles with the app's own colors and textures, so its attribution is OpenFreeMap / OpenMapTiles / OpenStreetMap. The map always opens in Illustrated.
 
 The free tier covers 50,000 map loads a month. The Mapbox logo and "© Mapbox © OpenStreetMap" attribution must stay visible.
 

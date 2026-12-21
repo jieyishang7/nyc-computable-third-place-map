@@ -59,7 +59,7 @@ const STYLES = {
   clean: { label: 'Clean', style: PROVIDER.style, pitch: 0, mapbox: USE_MAPBOX },
   illustrated: { label: 'Illustrated', style: ILLUSTRATED_STYLE, pitch: 40, mapbox: false },
 };
-let currentStyle = STYLES[localStorage.getItem('mapStyle')] ? localStorage.getItem('mapStyle') : 'clean';
+let currentStyle = 'illustrated'; // the map always opens in the Illustrated style
 const font = () => (STYLES[currentStyle].mapbox ? PROVIDER.font : ['Noto Sans Regular']);
 
 let GL, map;
@@ -545,7 +545,6 @@ async function onStyleReady() {
 function switchStyle(key) {
   if (key === currentStyle) return;
   currentStyle = key;
-  localStorage.setItem('mapStyle', key);
   for (const b of document.querySelectorAll('#style-switch button')) b.setAttribute('aria-pressed', b.dataset.style === key);
   tip?.remove();
   map.once('style.load', () => { onStyleReady(); });
